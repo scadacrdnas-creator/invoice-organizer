@@ -1,0 +1,11 @@
+# This file should not be checked into version control.
+# Copy this file to local.properties and modify as needed.
+
+# SDK location
+sdk.dir=/Users/yourusername/Library/Android/sdk
+
+# Keystore for release builds (optional)
+# keystore.path=/path/to/keystore.jks
+# keystore.password=your_password
+# key.alias=your_alias
+# key.password=your_key_password

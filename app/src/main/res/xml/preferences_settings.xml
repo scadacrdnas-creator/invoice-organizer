@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- General Settings Header -->
+    <PreferenceCategory
+        app:title="@string/general_settings"
+        app:iconSpaceReserved="false">
+
+        <!-- Auto-capture Delay -->
+        <ListPreference
+            app:key="settings_auto_capture_delay"
+            app:title="Auto-capture Delay"
+            app:summary="Delay before auto-capturing in batch mode"
+            app:entries="@array/auto_capture_delay_entries"
+            app:entryValues="@array/auto_capture_delay_values"
+            app:valueFrom="1" to="5"
+            app:defaultValue="2" />
+
+        <!-- Batch Mode Default -->
+        <SwitchPreferenceCompat
+            app:key="settings_batch_mode_default"
+            app:title="Batch Mode by Default"
+            app:summary="Enable batch mode when opening camera"
+            app:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <!-- OCR Settings Header -->
+    <PreferenceCategory
+        app:title="@string/ocr_settings"
+        app:iconSpaceReserved="false">
+
+        <!-- OCR Language -->
+        <ListPreference
+            app:key="settings_ocr_language"
+            app:title="OCR Language"
+            app:summary="Language for text recognition"
+            app:entries="@array/ocr_language_entries"
+            app:entryValues="@array/ocr_language_values"
+            app:defaultValue="eng" />
+
+        <!-- Auto-extract Amount -->
+        <SwitchPreferenceCompat
+            app:key="settings_auto_extract_amount"
+            app:title="Auto-extract Amount"
+            app:summary="Automatically extract amount from invoice"
+            app:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <!-- Storage Settings Header -->
+    <PreferenceCategory
+        app:title="@string/storage_settings"
+        app:iconSpaceReserved="false">
+
+        <!-- Clear Cache -->
+        <Preference
+            app:key="settings_clear_cache"
+            app:title="Clear Cache"
+            app:summary="Clear temporary files and cached images" />
+
+        <!-- Export Data -->
+        <Preference
+            app:key="settings_export_data"
+            app:title="Export Data"
+            app:summary="Export invoice data to CSV" />
+
+    </PreferenceCategory>
+
+    <!-- About Header -->
+    <PreferenceCategory
+        app:title="@string/about"
+        app:iconSpaceReserved="false">
+
+        <!-- Version -->
+        <Preference
+            app:key="settings_version"
+            app:title="Version"
+            app:summary="1.0.0" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

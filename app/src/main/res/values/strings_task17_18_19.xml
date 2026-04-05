@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Task 17: Camera Integration -->
+    <string name="capture">Capture</string>
+    <string name="capture_and_preview">Capture &amp; Preview</string>
+    <string name="photo_captured">Photo captured</string>
+    <string name="failed_to_capture">Failed to capture photo</string>
+    <string name="camera_permission_required">Camera permission required</string>
+    
+    <!-- Task 18: OCR Processing -->
+    <string name="ocr_processing">Processing...</string>
+    <string name="ocr_success">Invoice detected</string>
+    <string name="ocr_failed">Failed to read invoice</string>
+    <string name="no_text_detected">No text detected in image</string>
+    
+    <!-- Task 19: Batch Mode -->
+    <string name="batch_capture_mode">Batch Capture Mode</string>
+    <string name="photos_captured">photos captured</string>
+    <string name="review_photos">Review Photos</string>
+    <string name="discard_all">Discard All</string>
+    <string name="save_all">Save All</string>
+</resources>

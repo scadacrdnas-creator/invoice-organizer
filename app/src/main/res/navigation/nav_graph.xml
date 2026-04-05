@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/cameraFragment">
+
+    <!-- Camera Fragment -->
+    <fragment
+        android:id="@+id/cameraFragment"
+        android:name="com.invoiceorganizer.presentation.ui.camera.CameraFragment"
+        android:label="@string/nav_camera">
+        
+        <action
+            android:id="@+id/action_cameraFragment_to_previewFragment"
+            app:destination="@id/previewFragment" />
+        
+    </fragment>
+
+    <!-- Preview Fragment -->
+    <fragment
+        android:id="@+id/previewFragment"
+        android:name="com.invoiceorganizer.presentation.ui.preview.PreviewFragment"
+        android:label="@string/preview_invoice">
+        
+        <argument
+            android:name="image_path"
+            app:argType="string"
+            android:defaultValue="\"\"" />
+        
+        <argument
+            android:name="item_name"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="null" />
+        
+        <argument
+            android:name="amount"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="null" />
+
+    </fragment>
+
+    <!-- Invoices Fragment -->
+    <fragment
+        android:id="@+id/invoicesFragment"
+        android:name="com.invoiceorganizer.presentation.ui.invoices.InvoicesFragment"
+        android:label="@string/nav_invoices" />
+
+    <!-- Search Fragment -->
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.invoiceorganizer.presentation.ui.search.SearchFragment"
+        android:label="@string/nav_search" />
+
+    <!-- Statistics Fragment -->
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.invoiceorganizer.presentation.ui.statistics.StatisticsFragment"
+        android:label="@string/nav_statistics" />
+
+    <!-- Settings Fragment -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.invoiceorganizer.presentation.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+
+</navigation>

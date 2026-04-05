@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home Screen -->
+    <string name="welcome_home">Welcome</string>
+    <string name="capture_invoices_subtitle">Capture and organize your invoices</string>
+</resources>

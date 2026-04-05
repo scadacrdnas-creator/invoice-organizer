@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Task 14: Navigation & Settings Strings -->
+    <string name="nav_invoices">Invoices</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_export">Export</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="camera_settings">Camera Settings</string>
+    <string name="camera_resolution">Camera Resolution</string>
+    <string name="batch_mode">Batch Mode</string>
+    <string name="auto_save">Auto-save after Preview</string>
+    <string name="ocr_settings">OCR Settings</string>
+    <string name="ocr_language">OCR Language</string>
+    <string name="about">About</string>
+
+    <!-- Task 15: Database Migration Strings -->
+    <string name="db_migration_success">Database updated successfully</string>
+    <string name="db_migration_failed">Database update failed</string>
+
+    <!-- Task 16: UI Polish & Feedback -->
+    <string name="invoice_saved">Invoice saved</string>
+    <string name="invoice_deleted">Invoice deleted</string>
+    <string name="capture_success">Photo captured</string>
+    <string name="ocr_processing">Processing...
+</think> of 20308 chars. Use file tools to read the full file.]</string>
+    <string name="error_camera_permission">Camera permission required</string>
+    <string name="error_storage_permission">Storage permission required</string>
+    <string name="loading">Loading...</string>
+    <string name="retry">Retry</string>
+</resources>

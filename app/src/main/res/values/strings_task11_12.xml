@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Task 11: Invoice List Screen -->
+    <string name="icon_invoice">Invoice icon</string>
+    <string name="empty_list_icon">Empty list icon</string>
+    <string name="no_invoices_yet">No invoices yet</string>
+    <string name="start_capturing_invoices">Start capturing invoices to see them here</string>
+    
+    <!-- Task 12: Export Screen -->
+    <string name="export_invoices">Export Invoices</string>
+    <string name="date_range">Date Range</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="filter">Filter</string>
+    <string name="export_options">Export Options</string>
+    <string name="export_to_csv">Export to CSV</string>
+    <string name="export_info">CSV file will be saved to Downloads folder. You can share it via email, messaging apps, or other methods.</string>
+</resources>

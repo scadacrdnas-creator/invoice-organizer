@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Invoice Preview Screen -->
+    <string name="preview_invoice">Preview Invoice</string>
+    <string name="edit_and_save">Edit and save your invoice</string>
+    
+    <!-- Action Buttons -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="invoice_saved">Invoice saved</string>
+    <string name="failed_to_save_invoice">Failed to save invoice</string>
+</resources>

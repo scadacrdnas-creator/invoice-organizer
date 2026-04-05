@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Camera Screen -->
+    <string name="capture">Capture</string>
+    <string name="capture_and_preview">Capture &amp; Preview</string>
+    <string name="batch_mode">Batch Mode</string>
+    <string name="photo_captured">Photo captured</string>
+    <string name="photos_count">%d photo(s)</string>
+
+    <!-- OCR Processing -->
+    <string name="processing_ocr">Processing...</string>
+    <string name="ocr_complete">Invoice detected!</string>
+    <string name="ocr_failed">Failed to read invoice</string>
+    <string name="no_text_found">No text found in image</string>
+
+    <!-- Invoice Preview -->
+    <string name="preview_invoice">Preview Invoice</string>
+    <string name="edit_and_save">Edit and save your invoice</string>
+
+    <!-- Batch Review -->
+    <string name="review_photos">Review Photos</string>
+    <string name="discard_all">Discard All</string>
+    <string name="save_all">Save All</string>
+</resources>
